@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Shakthi 👋
 
-<!--
-**Shakthivel-Tech/Shakthivel-Tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Aspiring Full Stack Developer  
+🌱 Currently Learning: Python, JavaScript, React  
+🚀 Building real-world projects consistently  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+- Frontend: HTML, CSS, JavaScript
+- Backend: Python
+- Database: MySQL / MongoDB (learning)
+- Tools: Git, GitHub, VS Code
+
+---
+
+## 📌 2026 Goals
+- Build 5 Full Stack Projects
+- Master Data Structures
+- Land a Full Stack Developer job
